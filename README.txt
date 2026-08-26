@@ -1,9 +1,9 @@
-Comment utiliser ceci ?
+How to use :
 
-1. Télécharger les réponses du questionnaire en .csv
-- https://docs.google.com/forms/d/1Y_i-ErsNeBYAlniHZFUkqr-9aKGw0GE5kC0bZ5pwMnQ/edit
-- Aller dans l'onglet "Réponses", cliquer sur les 3 points "plus d'options", et "télécharger (.csv)"
+1. Be a pre-approved user because my Google Cloud project is test only so I need to add your email manually first.
 
-2. Ouvrir index.html (avec n'importe quel navigateur)
+2. This step is soon to be simplified with a proper webpage on github :
+- python -m http.server 8000
+- goto http://localhost:8000
 
-3. Cliquer sur le bouton et sélectionner le fichier csv avec les réponses
+3. Connect with google
