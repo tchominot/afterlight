@@ -163,7 +163,7 @@ async function refresh()
     }
 
     try {
-        document.getElementById("output").textContent = '';
+        document.getElementById("output").textContent = 'Loading ...';
 
         const answers = await fetch_answers(accessToken);
 
