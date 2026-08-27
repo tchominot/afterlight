@@ -30,8 +30,10 @@ const tokenClient = google.accounts.oauth2.initTokenClient({
 
 async function fetch_answers(token)
 {
-    const form = await fetch_form(accessToken);
-    const responses = await fetch_responses(accessToken);
+    const [form, responses] = await Promise.all([
+        fetch_form(accessToken),
+        fetch_responses(accessToken)
+    ]);
 
     const questionIds = form.items
         .filter(item => item.questionItem)
